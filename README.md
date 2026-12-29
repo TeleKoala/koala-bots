@@ -197,4 +197,4 @@ Gladly: write to hi@telekoala.com. The koala builds what many groups need and wh
 
 ---
 
-🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram bots, channels, groups and stickers. More lists: [awesome-telegram](https://github.com/TeleKoala/awesome-telegram). Questions: hi@telekoala.com
+🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram bots, channels, groups and stickers. More lists: [awesome-telegram](https://github.com/TeleKoala/awesome-telegram). Code to host a bot yourself: [telegram-bot-examples](https://github.com/TeleKoala/telegram-bot-examples). Questions: hi@telekoala.com
